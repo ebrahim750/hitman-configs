@@ -37,6 +37,8 @@ Dual Back Support - https://www.nexusmods.com/hitman3/mods/1109
 https://github.com/OrfeasZ/ZHMModSDK/releases
 
 NoClip Mod
+FreelancerSeeder Mod
+CustomAimAssist Mod
 
 
 
